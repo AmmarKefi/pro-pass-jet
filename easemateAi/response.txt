@@ -1,0 +1,2290 @@
+ALSO THIS MAYBE HELP YOU 
+TO FIND THE TRICK :
+
+
+URL de requête
+https://api.easemate.ai/api2/task/query_config
+Méthode de requête
+POST
+Code d'état
+200 OK
+Adresse distante
+104.18.20.195:443
+Règlement sur les URL de provenance
+strict-origin-when-cross-origin
+access-control-allow-headers
+*
+access-control-allow-methods
+*
+access-control-allow-origin
+*
+access-control-expose-headers
+*
+cf-cache-status
+DYNAMIC
+cf-ray
+9b4a45714fa7ee5d-MXP
+content-encoding
+gzip
+content-type
+application/json
+date
+Sat, 27 Dec 2025 16:42:27 GMT
+server
+cloudflare
+:authority
+api.easemate.ai
+:method
+POST
+:path
+/api2/task/query_config
+:scheme
+https
+accept
+application/json
+accept-encoding
+gzip, deflate, br, zstd
+accept-language
+en-US,en;q=0.9,fr-FR;q=0.8,fr;q=0.7,ar-TN;q=0.6,ar;q=0.5
+client-name
+chatpdf
+client-type
+web
+content-length
+2
+content-type
+application/json;charset=UTF-8
+device-identifier
+ed7010e695d2b3a7003bd574cab1b377
+device-platform
+Windows,Chrome
+device-type
+web
+device-uuid
+ed7010e695d2b3a7003bd574cab1b377
+lang
+en
+language
+en-US
+origin
+https://www.easemate.ai
+priority
+u=1, i
+product-code
+888
+referer
+https://www.easemate.ai/
+sec-ch-ua
+"Google Chrome";v="143", "Chromium";v="143", "Not A(Brand";v="24"
+sec-ch-ua-mobile
+?0
+sec-ch-ua-platform
+"Windows"
+sec-fetch-dest
+empty
+sec-fetch-mode
+cors
+sec-fetch-site
+same-site
+sign
+22ab16e3776e6e1be02dedcee96a9461
+site
+www.easemate.ai
+timestamp
+1766853747101747099
+user-agent
+Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
+
+
+{}
+
+{
+    "code": 200,
+    "message": "Succeed",
+    "data": {
+        "models": [
+            {
+                "id": 3,
+                "front_name": "GPT-4o mini",
+                "backend_name": "openai/gpt-4o-mini",
+                "description": "Optimized version of OpenAI GPT-4 with good cost-performance ratio",
+                "icon": "https://d1ptb5b3fy36g3.cloudfront.net/base/resource/model/ico_model_chatgpt.svg",
+                "tier": "basic",
+                "is_thinking": false,
+                "is_multimodal": false
+            },
+            {
+                "id": 4,
+                "front_name": "DeepSeek V3.2",
+                "backend_name": "deepseek/deepseek-v3.2",
+                "description": "Latest generation chat model from DeepSeek with excellent Chinese and English capabilities",
+                "icon": "https://d1ptb5b3fy36g3.cloudfront.net/base/resource/model/ico_model_deepseek.svg",
+                "tier": "basic",
+                "is_thinking": false,
+                "is_multimodal": false
+            },
+            {
+                "id": 5,
+                "front_name": "DeepSeek R1",
+                "backend_name": "deepseek/deepseek-r1",
+                "description": "Language model focused on reasoning ability with clear chain of thought",
+                "icon": "https://d1ptb5b3fy36g3.cloudfront.net/base/resource/model/ico_model_deepseek.svg",
+                "tier": "basic",
+                "is_thinking": true,
+                "is_multimodal": false
+            },
+            {
+                "id": 6,
+                "front_name": "Gemini 2.0 Flash",
+                "backend_name": "google/gemini-2.0-flash-001",
+                "description": "Google's lightweight multimodal model balancing speed and performance for versatile applications",
+                "icon": "https://d1ptb5b3fy36g3.cloudfront.net/base/resource/model/ico_model_gemini.svg",
+                "tier": "basic",
+                "is_thinking": false,
+                "is_multimodal": true
+            },
+            {
+                "id": 17,
+                "front_name": "Gemini 3.0 Flash",
+                "backend_name": "google/gemini-3-flash-preview",
+                "description": "Google's latest multimodal model optimized for speed and everyday tasks with enhanced reasoning and problem-solving capabilities",
+                "icon": "https://d1ptb5b3fy36g3.cloudfront.net/base/resource/model/ico_model_gemini.svg",
+                "tier": "basic",
+                "is_thinking": false,
+                "is_multimodal": true
+            },
+            {
+                "id": 10,
+                "front_name": "Kimi K2",
+                "backend_name": "moonshotai/kimi-k2",
+                "description": "Moonshot AI's second-generation Kimi model with enhanced long-context understanding and excellent Chinese-English bilingual capabilities, specializing in document analysis and multi-turn conversations",
+                "icon": "https://d1ptb5b3fy36g3.cloudfront.net/base/resource/model/ico_model_kimi.svg",
+                "tier": "basic",
+                "is_thinking": false,
+                "is_multimodal": false
+            },
+            {
+                "id": 8,
+                "front_name": "GPT-5",
+                "backend_name": "openai/gpt-5",
+                "description": "OpenAI's most advanced model with exceptional reasoning, creativity, and multimodal capabilities for complex tasks",
+                "icon": "https://d1ptb5b3fy36g3.cloudfront.net/base/resource/model/ico_model_chatgpt.svg",
+                "tier": "advanced",
+                "is_thinking": true,
+                "is_multimodal": true
+            },
+            {
+                "id": 14,
+                "front_name": "GPT-5.1",
+                "backend_name": "openai/gpt-5.1",
+                "description": "The latest GPT-5 model with stronger reasoning, improved instruction adherence, and a more natural, intuitive conversational style.",
+                "icon": "https://d1ptb5b3fy36g3.cloudfront.net/base/resource/model/ico_model_chatgpt.svg",
+                "tier": "advanced",
+                "is_thinking": true,
+                "is_multimodal": true
+            },
+            {
+                "id": 16,
+                "front_name": "GPT-5.2",
+                "backend_name": "openai/gpt-5.2-chat",
+                "description": "OpenAI's latest model with enhanced reasoning, improved instruction adherence, and a more natural, intuitive conversational style.",
+                "icon": "https://d1ptb5b3fy36g3.cloudfront.net/base/resource/model/ico_model_chatgpt.svg",
+                "tier": "advanced",
+                "is_thinking": true,
+                "is_multimodal": true
+            },
+            {
+                "id": 9,
+                "front_name": "Grok 4",
+                "backend_name": "x-ai/grok-4",
+                "description": "X.AI's fourth-generation large language model featuring exceptional reasoning abilities and creative expression, excels at handling complex problems with insightful responses and supports multi-turn conversations with deep analytical thinking",
+                "icon": "https://d1ptb5b3fy36g3.cloudfront.net/base/resource/model/ico_model_grok3.svg",
+                "tier": "advanced",
+                "is_thinking": true,
+                "is_multimodal": true
+            },
+            {
+                "id": 11,
+                "front_name": "Qwen3 235B",
+                "backend_name": "qwen/qwen3-235b-a22b",
+                "description": "Alibaba's flagship large language model with 235B parameters offering superior reasoning, creativity, and knowledge across multiple languages",
+                "icon": "https://d1ptb5b3fy36g3.cloudfront.net/base/resource/model/ico_model_qwen3.png",
+                "tier": "basic",
+                "is_thinking": true,
+                "is_multimodal": false
+            },
+            {
+                "id": 12,
+                "front_name": "o4-mini",
+                "backend_name": "openai/o4-mini",
+                "description": "OpenAI's compact and efficient version of GPT-4 offering balanced performance at lower cost",
+                "icon": "https://d1ptb5b3fy36g3.cloudfront.net/base/resource/model/ico_model_chatgpt.svg",
+                "tier": "advanced",
+                "is_thinking": true,
+                "is_multimodal": true
+            },
+            {
+                "id": 13,
+                "front_name": "Gemini 2.5 Pro",
+                "backend_name": "google/gemini-2.5-pro-preview",
+                "description": "Google's advanced multimodal model with enhanced reasoning, problem-solving and creative capabilities",
+                "icon": "https://d1ptb5b3fy36g3.cloudfront.net/base/resource/model/ico_model_gemini.svg",
+                "tier": "advanced",
+                "is_thinking": true,
+                "is_multimodal": true
+            },
+            {
+                "id": 15,
+                "front_name": "Gemini 3 Pro",
+                "backend_name": "google/gemini-3-pro-preview",
+                "description": "Google's flagship model for advanced multimodal reasoning, excelling in agentic coding, analysis, and complex tasks. Ideal for autonomous agents and scientific reasoning.",
+                "icon": "https://d1ptb5b3fy36g3.cloudfront.net/base/resource/model/ico_model_gemini.svg",
+                "tier": "advanced",
+                "is_thinking": true,
+                "is_multimodal": true
+            },
+            {
+                "id": 1,
+                "front_name": "Meta Llama 3.3",
+                "backend_name": "meta-llama/llama-3.3-70b-instruct",
+                "description": "Meta's latest 70B language model with excellent reasoning capabilities",
+                "icon": "https://d1ptb5b3fy36g3.cloudfront.net/base/resource/model/ico_model_llama.svg",
+                "tier": "basic",
+                "is_thinking": false,
+                "is_multimodal": false
+            },
+            {
+                "id": 2,
+                "front_name": "Claude 3 Haiku",
+                "backend_name": "anthropic/claude-3-haiku",
+                "description": "Anthropic's latest fast-response model balancing performance and speed",
+                "icon": "https://d1ptb5b3fy36g3.cloudfront.net/base/resource/model/ico_model_claude.svg",
+                "tier": "basic",
+                "is_thinking": false,
+                "is_multimodal": true
+            }
+        ],
+        "video_models": [
+            {
+                "id": 1001,
+                "name": "Runway",
+                "key": "runway",
+                "description": "Faster and cheaper",
+                "icon": "https://d1ptb5b3fy36g3.cloudfront.net/base/resource/model/ico_model_runway.svg"
+            },
+            {
+                "id": 1003,
+                "name": "Veo 3 fast",
+                "key": "veo_3_fast",
+                "description": "Videos with audio, great value",
+                "icon": "https://d1ptb5b3fy36g3.cloudfront.net/base/resource/model/ico_model_veo3.svg"
+            },
+            {
+                "id": 1002,
+                "name": "Veo 3",
+                "key": "veo_3",
+                "description": "Videos with audio, exquisite details",
+                "icon": "https://d1ptb5b3fy36g3.cloudfront.net/base/resource/model/ico_model_veo3.svg"
+            },
+            {
+                "id": 1011,
+                "name": "Veo 3.1",
+                "key": "veo_3.1",
+                "description": "Seamless cinematic realism with synchronized audio",
+                "icon": "https://d1ptb5b3fy36g3.cloudfront.net/base/resource/model/ico_model_veo3.svg"
+            },
+            {
+                "id": 1012,
+                "name": "Seedance Pro fast",
+                "key": "seedance_pro_fast",
+                "description": "Precise, detailed craft, faster",
+                "icon": "https://d1ptb5b3fy36g3.cloudfront.net/base/resource/model/ico_model_seedance.svg"
+            },
+            {
+                "id": 1004,
+                "name": "Seedance Lite",
+                "key": "seedance_lite",
+                "description": "Quick, easy output",
+                "icon": "https://d1ptb5b3fy36g3.cloudfront.net/base/resource/model/ico_model_seedance.svg"
+            },
+            {
+                "id": 1005,
+                "name": "Seedance Pro",
+                "key": "seedance_pro",
+                "description": "Precise, detailed craft",
+                "icon": "https://d1ptb5b3fy36g3.cloudfront.net/base/resource/model/ico_model_seedance.svg"
+            },
+            {
+                "id": 1006,
+                "name": "Kling Standard",
+                "key": "kling_standard",
+                "description": "Swift and efficiency",
+                "icon": "https://d1ptb5b3fy36g3.cloudfront.net/base/resource/model/ico_model_keling.svg"
+            },
+            {
+                "id": 1007,
+                "name": "Kling Pro",
+                "key": "kling_pro",
+                "description": "Advanced control & Exceptional Value",
+                "icon": "https://d1ptb5b3fy36g3.cloudfront.net/base/resource/model/ico_model_keling.svg"
+            },
+            {
+                "id": 1008,
+                "name": "Kling Master",
+                "key": "kling_master",
+                "description": "Superb Dynamics & Prompt Adherence",
+                "icon": "https://d1ptb5b3fy36g3.cloudfront.net/base/resource/model/ico_model_keling.svg"
+            },
+            {
+                "id": 1009,
+                "name": "Wan 2.2",
+                "key": "wan_2_2",
+                "description": "Film-like quality, delicate motion",
+                "icon": "https://d1ptb5b3fy36g3.cloudfront.net/base/resource/model/wanxiang.svg"
+            },
+            {
+                "id": 1013,
+                "name": "Wan 2.5",
+                "key": "wan_2_5",
+                "description": "High-quality videos with synchronized audio",
+                "icon": "https://d1ptb5b3fy36g3.cloudfront.net/base/resource/model/wanxiang.svg"
+            },
+            {
+                "id": 1014,
+                "name": "Wan 2.5 fast",
+                "key": "wan_2_5_fast",
+                "description": "Videos with synchronized audio, cheaper",
+                "icon": "https://d1ptb5b3fy36g3.cloudfront.net/base/resource/model/wanxiang.svg"
+            },
+            {
+                "id": 1015,
+                "name": "Wan 2.6",
+                "key": "wan_2_6",
+                "description": "Multi-shot, lipsync, auto audio",
+                "icon": "https://d1ptb5b3fy36g3.cloudfront.net/base/resource/model/wanxiang.svg"
+            },
+            {
+                "id": 1010,
+                "name": "Midjourney",
+                "key": "midjourney",
+                "description": "Aesthetically pleasing visuals",
+                "icon": "https://d1ptb5b3fy36g3.cloudfront.net/base/resource/model/ico_model_midjourney.svg"
+            },
+            {
+                "id": 1016,
+                "name": "Hailuo 02 Standard",
+                "key": "hailuo_02_standard",
+                "description": "Extreme physics simulations",
+                "icon": "https://d1ptb5b3fy36g3.cloudfront.net/base/resource/model/ico_model_hailuo.svg"
+            },
+            {
+                "id": 1017,
+                "name": "Hailuo 02 Pro",
+                "key": "hailuo_02_pro",
+                "description": "Highest video quality",
+                "icon": "https://d1ptb5b3fy36g3.cloudfront.net/base/resource/model/ico_model_hailuo.svg"
+            },
+            {
+                "id": 1018,
+                "name": "Hailuo 2.3 Standard",
+                "key": "hailuo_2_3_standard",
+                "description": "Superior motion control",
+                "icon": "https://d1ptb5b3fy36g3.cloudfront.net/base/resource/model/ico_model_hailuo.svg"
+            },
+            {
+                "id": 1019,
+                "name": "Hailuo 2.3 Pro",
+                "key": "hailuo_2_3_pro",
+                "description": "Superior motion control & artistic stylization",
+                "icon": "https://d1ptb5b3fy36g3.cloudfront.net/base/resource/model/ico_model_hailuo.svg"
+            },
+            {
+                "id": 1020,
+                "name": "Kling 1.6 Standard",
+                "key": "kling_1_6_standard",
+                "description": "Faster and realistic motions",
+                "icon": "https://d1ptb5b3fy36g3.cloudfront.net/base/resource/model/ico_model_keling.svg"
+            },
+            {
+                "id": 1021,
+                "name": "Kling 1.6 Pro",
+                "key": "kling_1_6_pro",
+                "description": "More realistic motions",
+                "icon": "https://d1ptb5b3fy36g3.cloudfront.net/base/resource/model/ico_model_keling.svg"
+            },
+            {
+                "id": 1022,
+                "name": "Kling 2.5 Turbo Pro",
+                "key": "kling_2_5_turbo_pro",
+                "description": "Cinematic video with emotional depth",
+                "icon": "https://d1ptb5b3fy36g3.cloudfront.net/base/resource/model/ico_model_keling.svg"
+            },
+            {
+                "id": 1023,
+                "name": "Kling 2.6",
+                "key": "kling_2_6",
+                "description": "Top-tier video generation with audio",
+                "icon": "https://d1ptb5b3fy36g3.cloudfront.net/base/resource/model/ico_model_keling.svg"
+            },
+            {
+                "id": 1024,
+                "name": "Kling O1",
+                "key": "kling_o1",
+                "description": "Multi-modal video model",
+                "icon": "https://d1ptb5b3fy36g3.cloudfront.net/base/resource/model/ico_model_keling.svg"
+            },
+            {
+                "id": 1025,
+                "name": "Pixverse V5",
+                "key": "pixverse_v5",
+                "description": "Sharper, smoother, smarter, faster",
+                "icon": "https://d1ptb5b3fy36g3.cloudfront.net/base/resource/model/favicon-pixverse.svg"
+            },
+            {
+                "id": 1027,
+                "name": "Sora 2",
+                "key": "sora_2",
+                "description": "Speed and flexibility",
+                "icon": "https://d1ptb5b3fy36g3.cloudfront.net/base/resource/model/ico_model_sora.svg"
+            },
+            {
+                "id": 1028,
+                "name": "Sora 2 Pro",
+                "key": "sora_2_pro",
+                "description": "Production-quality output",
+                "icon": "https://d1ptb5b3fy36g3.cloudfront.net/base/resource/model/ico_model_sora.svg"
+            },
+            {
+                "id": 1029,
+                "name": "Grok",
+                "key": "grok",
+                "description": "Understanding and contextual",
+                "icon": "https://d1ptb5b3fy36g3.cloudfront.net/base/resource/model/ico_model_grok3.svg"
+            }
+        ],
+        "image_models": [
+            {
+                "id": 10002,
+                "name": "GPT-4o",
+                "key": "gpt_4o",
+                "description": "Accurate, photorealistic outputs",
+                "icon": "https://d1ptb5b3fy36g3.cloudfront.net/base/resource/model/ico_model_chatgpt.svg"
+            },
+            {
+                "id": 10135,
+                "name": "GPT image 1.5",
+                "key": "gpt_image_1_5",
+                "description": "cost-efficient multimodal image editing model",
+                "icon": "https://d1ptb5b3fy36g3.cloudfront.net/base/resource/model/ico_model_chatgpt.svg"
+            },
+            {
+                "id": 10041,
+                "name": "Nano Banana",
+                "key": "nano_banana",
+                "description": "Perfect consistency, no watermark",
+                "icon": "https://d1ptb5b3fy36g3.cloudfront.net/base/resource/model/ico_model_gemini.svg"
+            },
+            {
+                "id": 10093,
+                "name": "Nano Banana Pro",
+                "key": "nano_banana_pro",
+                "description": "Nano Banana Pro",
+                "icon": "https://d1ptb5b3fy36g3.cloudfront.net/base/resource/model/ico_model_gemini.svg"
+            },
+            {
+                "id": 10003,
+                "name": "FLUX Kontext Pro",
+                "key": "flux_kontext_pro",
+                "description": "Faster and more consistent",
+                "icon": "https://d1ptb5b3fy36g3.cloudfront.net/base/resource/model/ico_flux.svg"
+            },
+            {
+                "id": 10008,
+                "name": "FLUX Kontext Max",
+                "key": "flux_kontext_max",
+                "description": "Better text generation capabilities",
+                "icon": "https://d1ptb5b3fy36g3.cloudfront.net/base/resource/model/ico_flux.svg"
+            },
+            {
+                "id": 10104,
+                "name": "FLUX 2 Pro",
+                "key": "flux_2_pro",
+                "description": "Enhanced realism, native editing",
+                "icon": "https://d1ptb5b3fy36g3.cloudfront.net/base/resource/model/ico_flux.svg"
+            },
+            {
+                "id": 10105,
+                "name": "FLUX 2 Flex",
+                "key": "flux_2_flex",
+                "description": "Precise image editing",
+                "icon": "https://d1ptb5b3fy36g3.cloudfront.net/base/resource/model/ico_flux.svg"
+            },
+            {
+                "id": 10083,
+                "name": "Wan 2.5 image",
+                "key": "wan_2_5_image",
+                "description": "For photorealism & creative control",
+                "icon": "https://d1ptb5b3fy36g3.cloudfront.net/base/resource/model/wanxiang.svg"
+            },
+            {
+                "id": 10084,
+                "name": "Qwen image",
+                "key": "qwen_image",
+                "description": "Semantic and appearance-level editing",
+                "icon": "https://d1ptb5b3fy36g3.cloudfront.net/base/resource/model/ico_model_qwen3.png"
+            },
+            {
+                "id": 10031,
+                "name": "Midjourney",
+                "key": "midjourney",
+                "description": "Detailed and vibrant",
+                "icon": "https://d1ptb5b3fy36g3.cloudfront.net/base/resource/model/ico_model_midjourney.svg"
+            },
+            {
+                "id": 10067,
+                "name": "Hunyuan Image 3",
+                "key": "hunyuan_image_3",
+                "description": "Stunning high-resolution images",
+                "icon": "https://d1ptb5b3fy36g3.cloudfront.net/base/resource/model/ico_model_hunyuan.svg"
+            },
+            {
+                "id": 10127,
+                "name": "Kling O1 Image",
+                "key": "kling_o1_image",
+                "description": "multi-modal image generation model",
+                "icon": "https://d1ptb5b3fy36g3.cloudfront.net/base/resource/model/ico_model_keling.svg"
+            }
+        ],
+        "objects": [
+            {
+                "id": 1,
+                "format": "PDF",
+                "icon": ""
+            },
+            {
+                "id": 2,
+                "format": "PNG",
+                "icon": ""
+            },
+            {
+                "id": 3,
+                "format": "HTML",
+                "icon": ""
+            },
+            {
+                "id": 4,
+                "format": "_BLOCK",
+                "icon": ""
+            }
+        ],
+        "operations": [
+            {
+                "id": 1,
+                "operation": "EXPLAIN",
+                "icon": ""
+            },
+            {
+                "id": 2,
+                "operation": "TRANSLATE",
+                "icon": ""
+            },
+            {
+                "id": 3,
+                "operation": "SUMMARIZE",
+                "icon": ""
+            },
+            {
+                "id": 100,
+                "operation": "MATH",
+                "icon": ""
+            },
+            {
+                "id": 101,
+                "operation": "COMMON_MISTAKE",
+                "icon": ""
+            },
+            {
+                "id": 102,
+                "operation": "RELATED_FORMULAS",
+                "icon": ""
+            },
+            {
+                "id": 103,
+                "operation": "QUICKQUIZ",
+                "icon": ""
+            },
+            {
+                "id": 104,
+                "operation": "KEY_CONCEPTS",
+                "icon": ""
+            },
+            {
+                "id": 105,
+                "operation": "PHYSICS",
+                "icon": ""
+            },
+            {
+                "id": 106,
+                "operation": "PHYSICS_COMMON_MISTAKE",
+                "icon": ""
+            },
+            {
+                "id": 107,
+                "operation": "PHYSICS_RELATED_FORMULAS",
+                "icon": ""
+            },
+            {
+                "id": 108,
+                "operation": "PHYSICS_QUICKQUIZ",
+                "icon": ""
+            },
+            {
+                "id": 109,
+                "operation": "PHYSICS_KEY_CONCEPTS",
+                "icon": ""
+            },
+            {
+                "id": 110,
+                "operation": "CHEMISTRY",
+                "icon": ""
+            },
+            {
+                "id": 111,
+                "operation": "CHEMISTRY_COMMON_MISTAKE",
+                "icon": ""
+            },
+            {
+                "id": 112,
+                "operation": "CHEMISTRY_RELATED_FORMULAS",
+                "icon": ""
+            },
+            {
+                "id": 113,
+                "operation": "CHEMISTRY_QUICKQUIZ",
+                "icon": ""
+            },
+            {
+                "id": 114,
+                "operation": "CHEMISTRY_KEY_CONCEPTS",
+                "icon": ""
+            },
+            {
+                "id": 115,
+                "operation": "QUIZ_GENERATOR",
+                "icon": ""
+            },
+            {
+                "id": 116,
+                "operation": "GENERAL_PROMPT_OPTIMIZER",
+                "icon": ""
+            },
+            {
+                "id": 117,
+                "operation": "IMAGE_PROMPT_OPTIMIZER",
+                "icon": ""
+            },
+            {
+                "id": 118,
+                "operation": "VIDEO_PROMPT_OPTIMIZER",
+                "icon": ""
+            },
+            {
+                "id": 119,
+                "operation": "MATH_CALCULATOR",
+                "icon": ""
+            },
+            {
+                "id": 120,
+                "operation": "GEOGRAPHY_QUIZ_GENERATOR",
+                "icon": ""
+            },
+            {
+                "id": 121,
+                "operation": "FORTUNE_TELLER",
+                "icon": ""
+            },
+            {
+                "id": 122,
+                "operation": "IMAGE_PROMPT_ENHANCE",
+                "icon": ""
+            },
+            {
+                "id": 123,
+                "operation": "VIDEO_PROMPT_ENHANCE",
+                "icon": ""
+            },
+            {
+                "id": 200,
+                "operation": "OCR",
+                "icon": ""
+            },
+            {
+                "id": 201,
+                "operation": "IDCARD",
+                "icon": ""
+            },
+            {
+                "id": 202,
+                "operation": "PASSPORT",
+                "icon": ""
+            },
+            {
+                "id": 203,
+                "operation": "OCR_TRANSLATE",
+                "icon": ""
+            },
+            {
+                "id": 300,
+                "operation": "LOVE_MESSAGE",
+                "icon": ""
+            },
+            {
+                "id": 301,
+                "operation": "AI_BYPASS",
+                "icon": ""
+            },
+            {
+                "id": 302,
+                "operation": "AI_DETECTOR",
+                "icon": ""
+            },
+            {
+                "id": 303,
+                "operation": "NEW_EMAIL",
+                "icon": ""
+            },
+            {
+                "id": 304,
+                "operation": "REPLAY_EMAIL",
+                "icon": ""
+            },
+            {
+                "id": 305,
+                "operation": "AI_STORY",
+                "icon": ""
+            },
+            {
+                "id": 306,
+                "operation": "AI_PARAPHRASING",
+                "icon": ""
+            },
+            {
+                "id": 307,
+                "operation": "SUMMARIZE_EMAIL",
+                "icon": ""
+            },
+            {
+                "id": 400,
+                "operation": "IMAGE_GENERATION",
+                "icon": ""
+            },
+            {
+                "id": 401,
+                "operation": "ACTION_FIGURE_STYLE",
+                "icon": ""
+            },
+            {
+                "id": 402,
+                "operation": "PET_TO_HUMAN",
+                "icon": ""
+            },
+            {
+                "id": 403,
+                "operation": "TO_INSTAGRAM",
+                "icon": ""
+            },
+            {
+                "id": 404,
+                "operation": "TO_X",
+                "icon": ""
+            },
+            {
+                "id": 405,
+                "operation": "TO_FACEBOOK",
+                "icon": ""
+            },
+            {
+                "id": 406,
+                "operation": "TO_DISNEY",
+                "icon": ""
+            },
+            {
+                "id": 407,
+                "operation": "TO_PIXAR",
+                "icon": ""
+            },
+            {
+                "id": 408,
+                "operation": "TO_CARTOON",
+                "icon": ""
+            },
+            {
+                "id": 409,
+                "operation": "TO_WATERCOLOR",
+                "icon": ""
+            },
+            {
+                "id": 410,
+                "operation": "TO_OILPAINTING",
+                "icon": ""
+            },
+            {
+                "id": 411,
+                "operation": "TO_ILLUSTRATION",
+                "icon": ""
+            },
+            {
+                "id": 412,
+                "operation": "TO_SIMPSON",
+                "icon": ""
+            },
+            {
+                "id": 413,
+                "operation": "TO_LEGO",
+                "icon": ""
+            },
+            {
+                "id": 414,
+                "operation": "TO_CYBERPUNK",
+                "icon": ""
+            },
+            {
+                "id": 415,
+                "operation": "TO_CLAY",
+                "icon": ""
+            },
+            {
+                "id": 416,
+                "operation": "ACTION_FIGURE_GENERATOR_2",
+                "icon": ""
+            },
+            {
+                "id": 417,
+                "operation": "TO_3D",
+                "icon": ""
+            },
+            {
+                "id": 418,
+                "operation": "TO_PIXEL",
+                "icon": ""
+            },
+            {
+                "id": 500,
+                "operation": "FLASHCARDS",
+                "icon": ""
+            },
+            {
+                "id": 501,
+                "operation": "FL_SAVE_TO_IMAGE",
+                "icon": ""
+            },
+            {
+                "id": 600,
+                "operation": "VIDEO_SUMMARIZE",
+                "icon": ""
+            },
+            {
+                "id": 601,
+                "operation": "VIDEO_CHAT",
+                "icon": ""
+            },
+            {
+                "id": 700,
+                "operation": "DOC_SUMMARIZE",
+                "icon": ""
+            },
+            {
+                "id": 701,
+                "operation": "DOC_CHAT",
+                "icon": ""
+            },
+            {
+                "id": 702,
+                "operation": "INVOICE_SCANNER",
+                "icon": ""
+            },
+            {
+                "id": 703,
+                "operation": "DOC_EXTRACT_TEXT",
+                "icon": ""
+            },
+            {
+                "id": 704,
+                "operation": "DOC_CHAT_EXPLAIN",
+                "icon": ""
+            },
+            {
+                "id": 705,
+                "operation": "DOC_CHAT_MATH_SOLVER",
+                "icon": ""
+            },
+            {
+                "id": 706,
+                "operation": "DOC_CHAT_PHYSICS_SOLVER",
+                "icon": ""
+            },
+            {
+                "id": 707,
+                "operation": "DOC_CHAT_CHEMISTRY_SOLVER",
+                "icon": ""
+            },
+            {
+                "id": 708,
+                "operation": "FOLDER_CHAT",
+                "icon": ""
+            },
+            {
+                "id": 709,
+                "operation": "RESUME_CHECKER",
+                "icon": ""
+            },
+            {
+                "id": 800,
+                "operation": "ESSAY_WRITER",
+                "icon": ""
+            },
+            {
+                "id": 801,
+                "operation": "GRAMMAR_CHECKER",
+                "icon": ""
+            },
+            {
+                "id": 900,
+                "operation": "AUDIO_SUMMARIZE",
+                "icon": ""
+            },
+            {
+                "id": 901,
+                "operation": "AUDIO_CHAT",
+                "icon": ""
+            },
+            {
+                "id": 910,
+                "operation": "MIND_MAP",
+                "icon": ""
+            },
+            {
+                "id": 920,
+                "operation": "AI_DIAGRAM_GENERATOR",
+                "icon": ""
+            },
+            {
+                "id": 10000,
+                "operation": "CUSTOMIZE",
+                "icon": ""
+            }
+        ],
+        "advanced_credit": [
+            {
+                "id": 10001,
+                "name": "Runway",
+                "resolution": "720p",
+                "duration": "5s",
+                "extra_image": 0,
+                "effects": "",
+                "credit": 30
+            },
+            {
+                "id": 10002,
+                "name": "GPT 4o Image",
+                "resolution": "0p",
+                "duration": "0s",
+                "extra_image": 0,
+                "effects": "",
+                "credit": 10
+            },
+            {
+                "id": 10003,
+                "name": "FLUX Kontext Pro",
+                "resolution": "0p",
+                "duration": "0s",
+                "extra_image": 0,
+                "effects": "",
+                "credit": 10
+            },
+            {
+                "id": 10004,
+                "name": "Veo 3",
+                "resolution": "720p",
+                "duration": "8s",
+                "extra_image": 0,
+                "effects": "",
+                "credit": 350
+            },
+            {
+                "id": 10005,
+                "name": "Veo 3 fast",
+                "resolution": "720p",
+                "duration": "8s",
+                "extra_image": 0,
+                "effects": "",
+                "credit": 70
+            },
+            {
+                "id": 10006,
+                "name": "Runway",
+                "resolution": "720p",
+                "duration": "10s",
+                "extra_image": 0,
+                "effects": "",
+                "credit": 100
+            },
+            {
+                "id": 10007,
+                "name": "Runway",
+                "resolution": "1080p",
+                "duration": "5s",
+                "extra_image": 0,
+                "effects": "",
+                "credit": 100
+            },
+            {
+                "id": 10008,
+                "name": "FLUX Kontext Max",
+                "resolution": "0p",
+                "duration": "0s",
+                "extra_image": 0,
+                "effects": "",
+                "credit": 20
+            },
+            {
+                "id": 10009,
+                "name": "Seedance Pro",
+                "resolution": "480p",
+                "duration": "5s",
+                "extra_image": 1,
+                "effects": "",
+                "credit": 35
+            },
+            {
+                "id": 10010,
+                "name": "Seedance Pro",
+                "resolution": "480p",
+                "duration": "10s",
+                "extra_image": 1,
+                "effects": "",
+                "credit": 75
+            },
+            {
+                "id": 10011,
+                "name": "Seedance Pro",
+                "resolution": "720p",
+                "duration": "5s",
+                "extra_image": 1,
+                "effects": "",
+                "credit": 75
+            },
+            {
+                "id": 10012,
+                "name": "Seedance Pro",
+                "resolution": "720p",
+                "duration": "10s",
+                "extra_image": 1,
+                "effects": "",
+                "credit": 100
+            },
+            {
+                "id": 10013,
+                "name": "Seedance Pro",
+                "resolution": "1080p",
+                "duration": "5s",
+                "extra_image": 1,
+                "effects": "",
+                "credit": 100
+            },
+            {
+                "id": 10014,
+                "name": "Seedance Pro",
+                "resolution": "1080p",
+                "duration": "10s",
+                "extra_image": 1,
+                "effects": "",
+                "credit": 200
+            },
+            {
+                "id": 10015,
+                "name": "Seedance Lite",
+                "resolution": "480p",
+                "duration": "5s",
+                "extra_image": 1,
+                "effects": "",
+                "credit": 20
+            },
+            {
+                "id": 10016,
+                "name": "Seedance Lite",
+                "resolution": "480p",
+                "duration": "10s",
+                "extra_image": 1,
+                "effects": "",
+                "credit": 40
+            },
+            {
+                "id": 10017,
+                "name": "Seedance Lite",
+                "resolution": "720p",
+                "duration": "5s",
+                "extra_image": 1,
+                "effects": "",
+                "credit": 40
+            },
+            {
+                "id": 10018,
+                "name": "Seedance Lite",
+                "resolution": "720p",
+                "duration": "10s",
+                "extra_image": 1,
+                "effects": "",
+                "credit": 60
+            },
+            {
+                "id": 10019,
+                "name": "Seedance Lite",
+                "resolution": "1080p",
+                "duration": "5s",
+                "extra_image": 1,
+                "effects": "",
+                "credit": 75
+            },
+            {
+                "id": 10020,
+                "name": "Seedance Lite",
+                "resolution": "1080p",
+                "duration": "10s",
+                "extra_image": 1,
+                "effects": "",
+                "credit": 150
+            },
+            {
+                "id": 10021,
+                "name": "Kling Master",
+                "resolution": "720p",
+                "duration": "5s",
+                "extra_image": 0,
+                "effects": "",
+                "credit": 200
+            },
+            {
+                "id": 10022,
+                "name": "Kling Master",
+                "resolution": "720p",
+                "duration": "10s",
+                "extra_image": 0,
+                "effects": "",
+                "credit": 400
+            },
+            {
+                "id": 10023,
+                "name": "Kling Pro",
+                "resolution": "720p",
+                "duration": "5s",
+                "extra_image": 1,
+                "effects": "",
+                "credit": 68
+            },
+            {
+                "id": 10024,
+                "name": "Kling Pro",
+                "resolution": "720p",
+                "duration": "10s",
+                "extra_image": 1,
+                "effects": "",
+                "credit": 135
+            },
+            {
+                "id": 10025,
+                "name": "Kling Standard",
+                "resolution": "720p",
+                "duration": "5s",
+                "extra_image": 0,
+                "effects": "",
+                "credit": 38
+            },
+            {
+                "id": 10026,
+                "name": "Kling Standard",
+                "resolution": "720p",
+                "duration": "10s",
+                "extra_image": 0,
+                "effects": "",
+                "credit": 75
+            },
+            {
+                "id": 10027,
+                "name": "Wan 2.2",
+                "resolution": "480p",
+                "duration": "5s",
+                "extra_image": 0,
+                "effects": "",
+                "credit": 35
+            },
+            {
+                "id": 10028,
+                "name": "Wan 2.2",
+                "resolution": "720p",
+                "duration": "5s",
+                "extra_image": 0,
+                "effects": "",
+                "credit": 75
+            },
+            {
+                "id": 10029,
+                "name": "Wan 2.2",
+                "resolution": "5b-720p",
+                "duration": "5s",
+                "extra_image": 0,
+                "effects": "",
+                "credit": 35
+            },
+            {
+                "id": 10030,
+                "name": "Midjourney",
+                "resolution": "480p ",
+                "duration": "5s",
+                "extra_image": 0,
+                "effects": "",
+                "credit": 40
+            },
+            {
+                "id": 10031,
+                "name": "Midjourney",
+                "resolution": "0p",
+                "duration": "0s",
+                "extra_image": 0,
+                "effects": "",
+                "credit": 40
+            },
+            {
+                "id": 10032,
+                "name": "Midjourney",
+                "resolution": "0p",
+                "duration": "0s",
+                "extra_image": 0,
+                "effects": "",
+                "credit": 40
+            },
+            {
+                "id": 10033,
+                "name": "Midjourney",
+                "resolution": "0p",
+                "duration": "0s",
+                "extra_image": 0,
+                "effects": "",
+                "credit": 40
+            },
+            {
+                "id": 10034,
+                "name": "Hailuo 02 Standard",
+                "resolution": "1080p",
+                "duration": "6s",
+                "extra_image": 1,
+                "effects": "",
+                "credit": 50
+            },
+            {
+                "id": 10035,
+                "name": "Hailuo 02 Standard",
+                "resolution": "1080p",
+                "duration": "10s",
+                "extra_image": 1,
+                "effects": "",
+                "credit": 120
+            },
+            {
+                "id": 10036,
+                "name": "Hailuo 02 Pro",
+                "resolution": "1080p",
+                "duration": "6s",
+                "extra_image": 1,
+                "effects": "",
+                "credit": 100
+            },
+            {
+                "id": 10037,
+                "name": "Kling 1.6 Standard",
+                "resolution": "720p",
+                "duration": "5s",
+                "extra_image": 0,
+                "effects": "",
+                "credit": 38
+            },
+            {
+                "id": 10038,
+                "name": "Kling 1.6 Standard",
+                "resolution": "720p",
+                "duration": "10s",
+                "extra_image": 0,
+                "effects": "",
+                "credit": 75
+            },
+            {
+                "id": 10039,
+                "name": "Kling 1.6 Pro",
+                "resolution": "720p",
+                "duration": "5s",
+                "extra_image": 0,
+                "effects": "",
+                "credit": 68
+            },
+            {
+                "id": 10040,
+                "name": "Kling 1.6 Pro",
+                "resolution": "720p",
+                "duration": "10s",
+                "extra_image": 0,
+                "effects": "",
+                "credit": 135
+            },
+            {
+                "id": 10041,
+                "name": "Nano Banana",
+                "resolution": "0p",
+                "duration": "0s",
+                "extra_image": 0,
+                "effects": "",
+                "credit": 15
+            },
+            {
+                "id": 10042,
+                "name": "Seedream 4.0",
+                "resolution": "0p",
+                "duration": "0s",
+                "extra_image": 0,
+                "effects": "",
+                "credit": 15
+            },
+            {
+                "id": 10043,
+                "name": "Pixverse V5",
+                "resolution": "360p",
+                "duration": "5s",
+                "extra_image": 1,
+                "effects": "",
+                "credit": 40
+            },
+            {
+                "id": 10044,
+                "name": "Pixverse V5",
+                "resolution": "360p",
+                "duration": "8s",
+                "extra_image": 1,
+                "effects": "",
+                "credit": 80
+            },
+            {
+                "id": 10045,
+                "name": "Pixverse V5",
+                "resolution": "540p",
+                "duration": "5s",
+                "extra_image": 1,
+                "effects": "",
+                "credit": 40
+            },
+            {
+                "id": 10046,
+                "name": "Pixverse V5",
+                "resolution": "540p",
+                "duration": "8s",
+                "extra_image": 1,
+                "effects": "",
+                "credit": 80
+            },
+            {
+                "id": 10047,
+                "name": "Pixverse V5",
+                "resolution": "720p",
+                "duration": "5s",
+                "extra_image": 1,
+                "effects": "",
+                "credit": 55
+            },
+            {
+                "id": 10048,
+                "name": "Pixverse V5",
+                "resolution": "720p",
+                "duration": "8s",
+                "extra_image": 1,
+                "effects": "",
+                "credit": 110
+            },
+            {
+                "id": 10049,
+                "name": "Pixverse V5",
+                "resolution": "1080p",
+                "duration": "5s",
+                "extra_image": 1,
+                "effects": "",
+                "credit": 110
+            },
+            {
+                "id": 10051,
+                "name": "wan 2.2 animate",
+                "resolution": "480p",
+                "duration": "0s",
+                "extra_image": 0,
+                "effects": "",
+                "credit": 20
+            },
+            {
+                "id": 10052,
+                "name": "wan 2.2 animate",
+                "resolution": "720p",
+                "duration": "0s",
+                "extra_image": 0,
+                "effects": "",
+                "credit": 40
+            },
+            {
+                "id": 10053,
+                "name": "Wan 2.5",
+                "resolution": "480p",
+                "duration": "5s",
+                "extra_image": 0,
+                "effects": "",
+                "credit": 50
+            },
+            {
+                "id": 10054,
+                "name": "Wan 2.5",
+                "resolution": "480p",
+                "duration": "10s",
+                "extra_image": 0,
+                "effects": "",
+                "credit": 120
+            },
+            {
+                "id": 10055,
+                "name": "Wan 2.5",
+                "resolution": "720p",
+                "duration": "5s",
+                "extra_image": 0,
+                "effects": "",
+                "credit": 120
+            },
+            {
+                "id": 10056,
+                "name": "Wan 2.5",
+                "resolution": "720p",
+                "duration": "10s",
+                "extra_image": 0,
+                "effects": "",
+                "credit": 220
+            },
+            {
+                "id": 10057,
+                "name": "Wan 2.5",
+                "resolution": "1080p",
+                "duration": "5s",
+                "extra_image": 0,
+                "effects": "",
+                "credit": 150
+            },
+            {
+                "id": 10058,
+                "name": "Wan 2.5",
+                "resolution": "1080p",
+                "duration": "10s",
+                "extra_image": 0,
+                "effects": "",
+                "credit": 320
+            },
+            {
+                "id": 10059,
+                "name": "Wan 2.5 fast",
+                "resolution": "720p",
+                "duration": "5s",
+                "extra_image": 0,
+                "effects": "",
+                "credit": 70
+            },
+            {
+                "id": 10060,
+                "name": "Wan 2.5 fast",
+                "resolution": "720p",
+                "duration": "10s",
+                "extra_image": 0,
+                "effects": "",
+                "credit": 140
+            },
+            {
+                "id": 10061,
+                "name": "Wan 2.5 fast",
+                "resolution": "1080p",
+                "duration": "5s",
+                "extra_image": 0,
+                "effects": "",
+                "credit": 110
+            },
+            {
+                "id": 10062,
+                "name": "Wan 2.5 fast",
+                "resolution": "1080p",
+                "duration": "10s",
+                "extra_image": 0,
+                "effects": "",
+                "credit": 230
+            },
+            {
+                "id": 10063,
+                "name": "Kling 2.5 Turbo Pro",
+                "resolution": "1080p",
+                "duration": "5s",
+                "extra_image": 1,
+                "effects": "",
+                "credit": 60
+            },
+            {
+                "id": 10064,
+                "name": "Kling 2.5 Turbo Pro",
+                "resolution": "1080p",
+                "duration": "10s",
+                "extra_image": 1,
+                "effects": "",
+                "credit": 120
+            },
+            {
+                "id": 10065,
+                "name": "Qwen Image Edit",
+                "resolution": "0p",
+                "duration": "0s",
+                "extra_image": 0,
+                "effects": "",
+                "credit": 15
+            },
+            {
+                "id": 10066,
+                "name": "Seedream 4.0",
+                "resolution": "0p",
+                "duration": "0s",
+                "extra_image": 0,
+                "effects": "",
+                "credit": 15
+            },
+            {
+                "id": 10067,
+                "name": "Hunyuan Image 3",
+                "resolution": "0p",
+                "duration": "0s",
+                "extra_image": 0,
+                "effects": "",
+                "credit": 15
+            },
+            {
+                "id": 10068,
+                "name": "Sora 2",
+                "resolution": "720p",
+                "duration": "4s",
+                "extra_image": 0,
+                "effects": "",
+                "credit": 80
+            },
+            {
+                "id": 10069,
+                "name": "Sora 2",
+                "resolution": "720p",
+                "duration": "8s",
+                "extra_image": 0,
+                "effects": "",
+                "credit": 150
+            },
+            {
+                "id": 10070,
+                "name": "Sora 2",
+                "resolution": "720p",
+                "duration": "12s",
+                "extra_image": 0,
+                "effects": "",
+                "credit": 240
+            },
+            {
+                "id": 10071,
+                "name": "Sora 2 Pro",
+                "resolution": "720p",
+                "duration": "4s",
+                "extra_image": 0,
+                "effects": "",
+                "credit": 240
+            },
+            {
+                "id": 10072,
+                "name": "Sora 2 Pro",
+                "resolution": "720p",
+                "duration": "8s",
+                "extra_image": 0,
+                "effects": "",
+                "credit": 480
+            },
+            {
+                "id": 10073,
+                "name": "Sora 2 Pro",
+                "resolution": "720p",
+                "duration": "12s",
+                "extra_image": 0,
+                "effects": "",
+                "credit": 720
+            },
+            {
+                "id": 10074,
+                "name": "Sora 2 Pro",
+                "resolution": "1080p",
+                "duration": "4s",
+                "extra_image": 0,
+                "effects": "",
+                "credit": 400
+            },
+            {
+                "id": 10075,
+                "name": "Sora 2 Pro",
+                "resolution": "1080p",
+                "duration": "8s",
+                "extra_image": 0,
+                "effects": "",
+                "credit": 800
+            },
+            {
+                "id": 10076,
+                "name": "Sora 2 Pro",
+                "resolution": "1080p",
+                "duration": "12s",
+                "extra_image": 0,
+                "effects": "",
+                "credit": 1200
+            },
+            {
+                "id": 10077,
+                "name": "Veo 3.1",
+                "resolution": "720p",
+                "duration": "4s",
+                "extra_image": 1,
+                "effects": "",
+                "credit": 300
+            },
+            {
+                "id": 10078,
+                "name": "Veo 3.1",
+                "resolution": "720p",
+                "duration": "6s",
+                "extra_image": 1,
+                "effects": "",
+                "credit": 400
+            },
+            {
+                "id": 10079,
+                "name": "Veo 3.1",
+                "resolution": "720p",
+                "duration": "8s",
+                "extra_image": 1,
+                "effects": "",
+                "credit": 500
+            },
+            {
+                "id": 10080,
+                "name": "Veo 3.1",
+                "resolution": "1080p",
+                "duration": "4s",
+                "extra_image": 1,
+                "effects": "",
+                "credit": 300
+            },
+            {
+                "id": 10081,
+                "name": "Veo 3.1",
+                "resolution": "1080p",
+                "duration": "6s",
+                "extra_image": 1,
+                "effects": "",
+                "credit": 400
+            },
+            {
+                "id": 10082,
+                "name": "Veo 3.1",
+                "resolution": "1080p",
+                "duration": "8s",
+                "extra_image": 1,
+                "effects": "",
+                "credit": 500
+            },
+            {
+                "id": 10083,
+                "name": "Wan 2.5 image",
+                "resolution": "0p",
+                "duration": "0s",
+                "extra_image": 0,
+                "effects": "",
+                "credit": 20
+            },
+            {
+                "id": 10084,
+                "name": "Qwen image",
+                "resolution": "0p",
+                "duration": "0s",
+                "extra_image": 0,
+                "effects": "",
+                "credit": 10
+            },
+            {
+                "id": 10085,
+                "name": "Face swap video",
+                "resolution": "0p",
+                "duration": "0s",
+                "extra_image": 0,
+                "effects": "",
+                "credit": 10
+            },
+            {
+                "id": 10086,
+                "name": "Image Translation",
+                "resolution": "0p",
+                "duration": "0s",
+                "extra_image": 0,
+                "effects": "",
+                "credit": 5
+            },
+            {
+                "id": 10087,
+                "name": "Image Background Remover",
+                "resolution": "0p",
+                "duration": "0s",
+                "extra_image": 0,
+                "effects": "",
+                "credit": 5
+            },
+            {
+                "id": 10088,
+                "name": "Hailuo 2.3 Pro",
+                "resolution": "1080p",
+                "duration": "5s",
+                "extra_image": 0,
+                "effects": "",
+                "credit": 100
+            },
+            {
+                "id": 10089,
+                "name": "Hailuo 2.3 Standard",
+                "resolution": "1080p",
+                "duration": "6s",
+                "extra_image": 0,
+                "effects": "",
+                "credit": 60
+            },
+            {
+                "id": 10090,
+                "name": "Hailuo 2.3 Standard",
+                "resolution": "1080p",
+                "duration": "10s",
+                "extra_image": 0,
+                "effects": "",
+                "credit": 120
+            },
+            {
+                "id": 10091,
+                "name": "Wan 2.2 video edit",
+                "resolution": "480p",
+                "duration": "0s",
+                "extra_image": 0,
+                "effects": "",
+                "credit": 50
+            },
+            {
+                "id": 10092,
+                "name": "Wan 2.2 video edit",
+                "resolution": "720p",
+                "duration": "0s",
+                "extra_image": 0,
+                "effects": "",
+                "credit": 100
+            },
+            {
+                "id": 10093,
+                "name": "Nano Banana 2",
+                "resolution": "0p",
+                "duration": "0s",
+                "extra_image": 0,
+                "effects": "",
+                "credit": 25
+            },
+            {
+                "id": 10094,
+                "name": "infinitetalk",
+                "resolution": "480p",
+                "duration": "0s",
+                "extra_image": 0,
+                "effects": "",
+                "credit": 30
+            },
+            {
+                "id": 10095,
+                "name": "infinitetalk",
+                "resolution": "720p",
+                "duration": "0s",
+                "extra_image": 0,
+                "effects": "",
+                "credit": 60
+            },
+            {
+                "id": 10096,
+                "name": "wan 2.2 speech to video",
+                "resolution": "480p",
+                "duration": "0s",
+                "extra_image": 0,
+                "effects": "",
+                "credit": 30
+            },
+            {
+                "id": 10097,
+                "name": "wan 2.2 speech to video",
+                "resolution": "720p",
+                "duration": "0s",
+                "extra_image": 0,
+                "effects": "",
+                "credit": 60
+            },
+            {
+                "id": 10098,
+                "name": "Grok",
+                "resolution": "720p",
+                "duration": "6s",
+                "extra_image": 0,
+                "effects": "",
+                "credit": 50
+            },
+            {
+                "id": 10099,
+                "name": "Midjourney",
+                "resolution": "720p",
+                "duration": "5s",
+                "extra_image": 0,
+                "effects": "",
+                "credit": 120
+            },
+            {
+                "id": 10100,
+                "name": "Grok",
+                "resolution": "0p",
+                "duration": "0s",
+                "extra_image": 0,
+                "effects": "",
+                "credit": 10
+            },
+            {
+                "id": 10101,
+                "name": "water mark remover",
+                "resolution": "0p",
+                "duration": "0s",
+                "extra_image": 0,
+                "effects": "",
+                "credit": 10
+            },
+            {
+                "id": 10102,
+                "name": "image face swap",
+                "resolution": "0p",
+                "duration": "0s",
+                "extra_image": 0,
+                "effects": "",
+                "credit": 10
+            },
+            {
+                "id": 10103,
+                "name": "video watermark remover",
+                "resolution": "0p",
+                "duration": "0s",
+                "extra_image": 0,
+                "effects": "",
+                "credit": 10
+            },
+            {
+                "id": 10104,
+                "name": "FLUX 2 Pro",
+                "resolution": "0p",
+                "duration": "0s",
+                "extra_image": 0,
+                "effects": "",
+                "credit": 30
+            },
+            {
+                "id": 10105,
+                "name": "FLUX 2 Flex",
+                "resolution": "0p",
+                "duration": "0s",
+                "extra_image": 0,
+                "effects": "",
+                "credit": 40
+            },
+            {
+                "id": 10109,
+                "name": "Seedance Pro fast",
+                "resolution": "480p",
+                "duration": "5s",
+                "extra_image": 0,
+                "effects": "",
+                "credit": 20
+            },
+            {
+                "id": 10110,
+                "name": "Seedance Pro fast",
+                "resolution": "480p",
+                "duration": "10s",
+                "extra_image": 0,
+                "effects": "",
+                "credit": 40
+            },
+            {
+                "id": 10111,
+                "name": "Seedance Pro fast",
+                "resolution": "720p",
+                "duration": "5s",
+                "extra_image": 0,
+                "effects": "",
+                "credit": 50
+            },
+            {
+                "id": 10112,
+                "name": "Seedance Pro fast",
+                "resolution": "720p",
+                "duration": "10s",
+                "extra_image": 0,
+                "effects": "",
+                "credit": 80
+            },
+            {
+                "id": 10113,
+                "name": "Seedance Pro fast",
+                "resolution": "1080p",
+                "duration": "5s",
+                "extra_image": 0,
+                "effects": "",
+                "credit": 100
+            },
+            {
+                "id": 10114,
+                "name": "Seedance Pro fast",
+                "resolution": "1080p",
+                "duration": "10s",
+                "extra_image": 0,
+                "effects": "",
+                "credit": 180
+            },
+            {
+                "id": 10115,
+                "name": "Video Upscaler",
+                "resolution": "720p",
+                "duration": "0s",
+                "extra_image": 0,
+                "effects": "",
+                "credit": 30
+            },
+            {
+                "id": 10116,
+                "name": "Video Upscaler",
+                "resolution": "1080p",
+                "duration": "0s",
+                "extra_image": 0,
+                "effects": "",
+                "credit": 30
+            },
+            {
+                "id": 10117,
+                "name": "Video Upscaler",
+                "resolution": "2K",
+                "duration": "0s",
+                "extra_image": 0,
+                "effects": "",
+                "credit": 60
+            },
+            {
+                "id": 10118,
+                "name": "Video Upscaler",
+                "resolution": "4K",
+                "duration": "0s",
+                "extra_image": 0,
+                "effects": "",
+                "credit": 100
+            },
+            {
+                "id": 10119,
+                "name": "Kling 2.6",
+                "resolution": "720p",
+                "duration": "5s",
+                "extra_image": 0,
+                "effects": "",
+                "credit": 70
+            },
+            {
+                "id": 10120,
+                "name": "Kling 2.6",
+                "resolution": "720p",
+                "duration": "10s",
+                "extra_image": 0,
+                "effects": "",
+                "credit": 140
+            },
+            {
+                "id": 10121,
+                "name": "Kling 2.6",
+                "resolution": "720p",
+                "duration": "5s",
+                "extra_image": 0,
+                "effects": "sound",
+                "credit": 140
+            },
+            {
+                "id": 10122,
+                "name": "Kling 2.6",
+                "resolution": "720p",
+                "duration": "10s",
+                "extra_image": 0,
+                "effects": "sound",
+                "credit": 280
+            },
+            {
+                "id": 10123,
+                "name": "Kling O1",
+                "resolution": "720p",
+                "duration": "5s",
+                "extra_image": 1,
+                "effects": "",
+                "credit": 120
+            },
+            {
+                "id": 10124,
+                "name": "Kling O1",
+                "resolution": "720p",
+                "duration": "10s",
+                "extra_image": 1,
+                "effects": "",
+                "credit": 220
+            },
+            {
+                "id": 10125,
+                "name": "Kling O1 video edit",
+                "resolution": "720p",
+                "duration": "0s",
+                "extra_image": 0,
+                "effects": "",
+                "credit": 30
+            },
+            {
+                "id": 10126,
+                "name": "Kling O1 video edit fast",
+                "resolution": "720p",
+                "duration": "0s",
+                "extra_image": 0,
+                "effects": "",
+                "credit": 20
+            },
+            {
+                "id": 10127,
+                "name": "Kling O1 image",
+                "resolution": "0p",
+                "duration": "0s",
+                "extra_image": 0,
+                "effects": "",
+                "credit": 40
+            },
+            {
+                "id": 10128,
+                "name": "Christmas Filter",
+                "resolution": "720p",
+                "duration": "5s",
+                "extra_image": 1,
+                "effects": "",
+                "credit": 40
+            },
+            {
+                "id": 10129,
+                "name": "Wan 2.6",
+                "resolution": "720p",
+                "duration": "5s",
+                "extra_image": 0,
+                "effects": "",
+                "credit": 100
+            },
+            {
+                "id": 10130,
+                "name": "Wan 2.6",
+                "resolution": "720p",
+                "duration": "10s",
+                "extra_image": 0,
+                "effects": "",
+                "credit": 200
+            },
+            {
+                "id": 10131,
+                "name": "Wan 2.6",
+                "resolution": "720p",
+                "duration": "15s",
+                "extra_image": 0,
+                "effects": "",
+                "credit": 260
+            },
+            {
+                "id": 10132,
+                "name": "Wan 2.6",
+                "resolution": "1080p",
+                "duration": "5s",
+                "extra_image": 0,
+                "effects": "",
+                "credit": 120
+            },
+            {
+                "id": 10133,
+                "name": "Wan 2.6",
+                "resolution": "1080p",
+                "duration": "10s",
+                "extra_image": 0,
+                "effects": "",
+                "credit": 240
+            },
+            {
+                "id": 10134,
+                "name": "Wan 2.6",
+                "resolution": "1080p",
+                "duration": "15s",
+                "extra_image": 0,
+                "effects": "",
+                "credit": 360
+            },
+            {
+                "id": 10135,
+                "name": "GPT image 1.5",
+                "resolution": "low",
+                "duration": "0s",
+                "extra_image": 0,
+                "effects": "",
+                "credit": 15
+            },
+            {
+                "id": 10136,
+                "name": "GPT image 1.5",
+                "resolution": "medium",
+                "duration": "0s",
+                "extra_image": 0,
+                "effects": "",
+                "credit": 15
+            },
+            {
+                "id": 10137,
+                "name": "GPT image 1.5",
+                "resolution": "high",
+                "duration": "0s",
+                "extra_image": 0,
+                "effects": "",
+                "credit": 40
+            },
+            {
+                "id": 10138,
+                "name": "Seedance 1.5 Pro",
+                "resolution": "480p",
+                "duration": "5s",
+                "extra_image": 1,
+                "effects": "",
+                "credit": 30
+            },
+            {
+                "id": 10139,
+                "name": "Seedance 1.5 Pro",
+                "resolution": "480p",
+                "duration": "10s",
+                "extra_image": 1,
+                "effects": "",
+                "credit": 30
+            },
+            {
+                "id": 10140,
+                "name": "Seedance 1.5 Pro",
+                "resolution": "720p",
+                "duration": "5s",
+                "extra_image": 1,
+                "effects": "",
+                "credit": 40
+            },
+            {
+                "id": 10141,
+                "name": "Seedance 1.5 Pro",
+                "resolution": "720p",
+                "duration": "10s",
+                "extra_image": 1,
+                "effects": "",
+                "credit": 70
+            },
+            {
+                "id": 10142,
+                "name": "Seedance 1.5 Pro",
+                "resolution": "480p",
+                "duration": "5s",
+                "extra_image": 1,
+                "effects": "sound",
+                "credit": 30
+            },
+            {
+                "id": 10143,
+                "name": "Seedance 1.5 Pro",
+                "resolution": "480p",
+                "duration": "10s",
+                "extra_image": 1,
+                "effects": "sound",
+                "credit": 60
+            },
+            {
+                "id": 10144,
+                "name": "Seedance 1.5 Pro",
+                "resolution": "720p",
+                "duration": "5s",
+                "extra_image": 1,
+                "effects": "sound",
+                "credit": 70
+            },
+            {
+                "id": 10145,
+                "name": "Seedance 1.5 Pro",
+                "resolution": "720p",
+                "duration": "10s",
+                "extra_image": 1,
+                "effects": "sound",
+                "credit": 120
+            },
+            {
+                "id": 10146,
+                "name": "Kling motion control",
+                "resolution": "720p",
+                "duration": "0s",
+                "extra_image": 0,
+                "effects": "",
+                "credit": 130
+            }
+        ],
+        "sign_in": [
+            {
+                "day": 1,
+                "reward": 10
+            },
+            {
+                "day": 2,
+                "reward": 10
+            },
+            {
+                "day": 3,
+                "reward": 10
+            },
+            {
+                "day": 4,
+                "reward": 30
+            },
+            {
+                "day": 5,
+                "reward": 30
+            },
+            {
+                "day": 6,
+                "reward": 30
+            },
+            {
+                "day": 7,
+                "reward": 80
+            }
+        ],
+        "register_token": 200000,
+        "payment": "CB"
+    }
+}
